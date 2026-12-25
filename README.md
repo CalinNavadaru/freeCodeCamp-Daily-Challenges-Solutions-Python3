@@ -5,7 +5,7 @@ This repository contains my Python3 solutions for the daily challenges from free
 ## File and Directories Structure
 - Each solution is a `.py` file;
 - These are grouped by month (from 1 to 12);
-- Filenames follow the format: `<day>_<Challenge_name>.py` where ` `, `:`, `-` and `,` are replace with `_`.
+- Filenames follow the format: `<day>_<Challenge_name>.py` where ` `, `!`, `:`, `-` and `,` are replace with `_`.
 
 ## Usage
 - Browse the files to see my solutions for each daily challenge;
